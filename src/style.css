@@ -1,0 +1,19 @@
+.timers {
+    font-size: 32px;
+    text-align: center;
+    margin: 20px;
+}
+.start-btn {
+    display: block;
+    margin: 20px auto;
+    padding: 10px 20px;
+    font-size: 18px;
+}
+.warning {
+    animation: blink 0.5s infinite alternate;
+    color: red;
+}
+@keyframes blink {
+    from { transform: scale(1); }
+    to { transform: scale(1.3); }
+}
